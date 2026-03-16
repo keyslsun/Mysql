@@ -1,0 +1,20 @@
+2026-03-15T06:27:08.735174Z 0 [System] [MY-013169] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld.exe (mysqld 8.0.31) initializing of server in progress as process 24476
+2026-03-15T06:27:08.757098Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-03-15T06:27:09.161034Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-03-15T06:27:09.757911Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-03-15T06:28:15.118026Z 0 [System] [MY-010116] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld (mysqld 8.0.31) starting as process 23264
+2026-03-15T06:28:15.238361Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-03-15T06:28:15.405170Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-03-15T06:28:15.596168Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-03-15T06:28:15.596524Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-03-15T06:28:15.640136Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-03-15T06:28:15.640226Z 0 [System] [MY-010931] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld: ready for connections. Version: '8.0.31'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-03-15T13:40:41.725193Z 0 [System] [MY-013105] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld: Normal shutdown.
+2026-03-15T13:40:43.245217Z 0 [System] [MY-010910] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld: Shutdown complete (mysqld 8.0.31)  MySQL Community Server - GPL.
+2026-03-15T13:41:24.225349Z 0 [System] [MY-010116] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld (mysqld 8.0.31) starting as process 6420
+2026-03-15T13:41:24.257023Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-03-15T13:41:24.485774Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-03-15T13:41:24.737372Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-03-15T13:41:24.737914Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-03-15T13:41:24.781836Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-03-15T13:41:24.781907Z 0 [System] [MY-010931] [Server] D:\development\mysql-8.0.31-winx64\bin\mysqld: ready for connections. Version: '8.0.31'  socket: ''  port: 3306  MySQL Community Server - GPL.
